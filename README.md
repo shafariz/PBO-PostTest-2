@@ -1,0 +1,4 @@
+# Shafa Rizqi Nur Wahidah - 2409116041
+
+## Deskripsi Singkat Program
+Program ini adalah aplikasi sederhana berbasis Java yang digunakan untuk mengelola daftar wahana di taman hiburan. Program dibuat dengan konsep Object-Oriented Programming (OOP) dan menggunakan ArrayList untuk menyimpan data. Struktur program dibagi menjadi tiga package, yaitu package model untuk menyimpan struktur data wahana, package service untuk mengatur logika CRUD (Create, Read, Update, Delete), dan package main yang berfungsi menjalankan program serta menampilkan menu kepada pengguna. Saat program dijalankan, pengguna dapat memilih menu untuk menambah wahana baru, melihat daftar wahana, mengubah data wahana, atau menghapus wahana. Program ini juga sudah memiliki data awal tiga wahana agar lebih mudah saat diuji dan digunakan.
